@@ -13,6 +13,65 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000374614286516" />
+      <entry key="S2" value="1.131560458679373" />
+      <entry key="S5" value="1.6734013742084408" />
+      <entry key="S10" value="2.164311140397519" />
+      <entry key="S30" value="2.8765144626338657" />
+      <entry key="S60" value="3.9733093960807255" />
+      <entry key="M2" value="7.397297415798052" />
+      <entry key="M5" value="18.873883082596393" />
+      <entry key="M10" value="32.33459823026277" />
+      <entry key="M15" value="40.90994570783521" />
+      <entry key="M30" value="54.28703949074237" />
+      <entry key="H1" value="64.0346599885724" />
+      <entry key="H2" value="70.03878591488953" />
+      <entry key="H4" value="73.38844947920968" />
+      <entry key="D1" value="76.3788323353852" />
+      <entry key="W1" value="76.91077604297583" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.4736678744244669E-36" />
+      <entry key="MS500" value="6.818359930537987E-8" />
+      <entry key="S2" value="0.016159204637086373" />
+      <entry key="S5" value="0.19202951822020697" />
+      <entry key="S10" value="0.43821172761600874" />
+      <entry key="S30" value="0.7595586820587348" />
+      <entry key="S60" value="0.8715604508173957" />
+      <entry key="M2" value="0.9447701323159048" />
+      <entry key="M5" value="1.3505395057065344" />
+      <entry key="M10" value="2.2135058644662826" />
+      <entry key="M15" value="2.809749770195942" />
+      <entry key="M30" value="3.692268732098522" />
+      <entry key="H1" value="4.281980006642931" />
+      <entry key="H2" value="4.623325688616742" />
+      <entry key="H4" value="4.807025472497648" />
+      <entry key="D1" value="4.967173809500045" />
+      <entry key="W1" value="4.995294025542125" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.7682099228188212E-21" />
+      <entry key="MS500" value="9.792642583627736E-5" />
+      <entry key="S2" value="0.2185467311781236" />
+      <entry key="S5" value="1.169457007017802" />
+      <entry key="S10" value="2.1320049373508074" />
+      <entry key="S30" value="3.435390231451579" />
+      <entry key="S60" value="4.731158300931366" />
+      <entry key="M2" value="8.264565295001294" />
+      <entry key="M5" value="20.150410081935995" />
+      <entry key="M10" value="34.47852065191296" />
+      <entry key="M15" value="43.658994209823256" />
+      <entry key="M30" value="57.93807620599767" />
+      <entry key="H1" value="68.29220790728928" />
+      <entry key="H2" value="74.64875010065491" />
+      <entry key="H4" value="78.1884792249648" />
+      <entry key="D1" value="81.34479375628537" />
+      <entry key="W1" value="81.90589569602942" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 8,
   "fromUser": false
@@ -58,5 +117,16 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>
